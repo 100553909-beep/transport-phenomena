@@ -1,3 +1,5 @@
+# Dependencias usadas por los scripts de seleccion y analisis de burbujas
 numpy
 matplotlib
 opencv-python
+Pillow
